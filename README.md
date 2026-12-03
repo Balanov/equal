@@ -19,6 +19,18 @@
   </p>
 </div>
 
+**The problem.** Your app cannot call a paid, rate-limited or unsafe API from a test, from CI or from a laptop without somebody paying the bill.
+
+**What you get.**
+
+- Records real traffic into a local sandbox - one static Go binary, any HTTP SDK.
+- Replays the recorded traffic offline, as fast as the test needs.
+- Generates an OpenAPI description from what the server actually did.
+- Differential testing: run the live service and the sandbox, compare the answers.
+- No network needed once recorded, so CI stays deterministic.
+- Local-first: the sandbox is a process on your machine, not a service.
+
+
 <div align="center">
   <img src="docs/readme/demo.gif" alt="Recorded EQUAL end-to-end proof: record, redaction, OpenAPI export, offline replay, fail-closed miss and candidate verification pass in 22 checks" width="100%">
   <p><sub>Recorded end-to-end proof: <a href="bench/results/windows-amd64-proof.json">22 checks passed</a> · <a href="bench/README.md">Run the proof yourself</a>.</sub></p>
