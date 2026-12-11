@@ -15,7 +15,7 @@
     <a href="https://github.com/Balanov/equal/actions/workflows/ci.yml"><img src="https://github.com/Balanov/equal/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
     <a href="https://github.com/Balanov/equal/releases/latest"><img src="https://img.shields.io/github/v/release/Balanov/equal" alt="Latest release"></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="MIT license"></a>
-    <a href="go.mod"><img src="https://img.shields.io/badge/Go-1.26%2B-00ADD8?logo=go&logoColor=white" alt="Go 1.26+"></a>
+    <a href="go.mod"><img src="https://img.shields.io/badge/Go-1.26%2B-00ADD8?logo=go&logoColor=white" alt="Go 1.26+"></a> <a href="https://github.com/Balanov/equal"><img src="https://img.shields.io/github/stars/Balanov/equal?style=social" alt="GitHub stars"></a>
   </p>
 </div>
 
@@ -71,7 +71,7 @@ curl -fsSL https://raw.githubusercontent.com/Balanov/equal/main/install.sh | sh
 equal --version
 ```
 
-Set `EQUAL_VERSION=0.2.0` to pin a version and `EQUAL_INSTALL_DIR` to change `$HOME/.local/bin`.
+Set `EQUAL_VERSION=0.2.1` to pin a version and `EQUAL_INSTALL_DIR` to change `$HOME/.local/bin`.
 
 ### Windows PowerShell
 
@@ -80,7 +80,7 @@ irm https://raw.githubusercontent.com/Balanov/equal/main/install.ps1 | iex
 equal --version
 ```
 
-Set `$env:EQUAL_VERSION = "0.2.0"` to pin a version and `$env:EQUAL_INSTALL_DIR` to change the install directory.
+Set `$env:EQUAL_VERSION = "0.2.1"` to pin a version and `$env:EQUAL_INSTALL_DIR` to change the install directory.
 
 ### Go
 
@@ -99,6 +99,8 @@ go build -trimpath -ldflags="-s -w" -o bin/equal ./cmd/equal
 ```
 
 On Windows, use `bin/equal.exe`. Every release includes SHA-256 checksums. The binaries are not code-signed yet.
+
+**Track it.** [Star the repository](https://github.com/Balanov/equal) if the recorder does its job · [Releases](https://github.com/Balanov/equal/releases) · [Changelog](CHANGELOG.md) · [Website](https://balanov.pro/equal/)
 
 ## Start in 90 seconds
 
