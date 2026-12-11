@@ -33,7 +33,7 @@ curl -fsSL https://raw.githubusercontent.com/Balanov/equal/main/install.sh | sh
 equal --version
 ```
 
-`EQUAL_VERSION=0.2.0` фиксирует версию, `EQUAL_INSTALL_DIR` меняет `$HOME/.local/bin`.
+`EQUAL_VERSION=0.2.1` фиксирует версию, `EQUAL_INSTALL_DIR` меняет `$HOME/.local/bin`.
 
 Windows PowerShell:
 
@@ -42,7 +42,7 @@ irm https://raw.githubusercontent.com/Balanov/equal/main/install.ps1 | iex
 equal --version
 ```
 
-`$env:EQUAL_VERSION = "0.2.0"` фиксирует версию, `$env:EQUAL_INSTALL_DIR` меняет каталог установки.
+`$env:EQUAL_VERSION = "0.2.1"` фиксирует версию, `$env:EQUAL_INSTALL_DIR` меняет каталог установки.
 
 Также можно использовать Go 1.26+:
 
@@ -59,6 +59,8 @@ go build -trimpath -ldflags="-s -w" -o bin/equal ./cmd/equal
 ```
 
 На Windows вывод — `bin/equal.exe`. Каждый релиз содержит SHA-256 checksums. Бинарники пока не code-signed.
+
+**Следите за проектом.** [Поставьте звезду](https://github.com/Balanov/equal), если запись работает · [Релизы](https://github.com/Balanov/equal/releases) · [История изменений](CHANGELOG.md) · [Сайт](https://balanov.pro/equal/)
 
 ## Старт за 90 секунд
 
